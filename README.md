@@ -1,16 +1,34 @@
-# Magic The Gathering Card Search Engine
+# Magic Card Catalog
 
-https://mtgsearchengine.shawnallen.dev/
+A responsive card search experience for Magic: The Gathering, built with React
+and powered by Scryfall.
 
-## Author
+## Features
 
-Shawn Allen
+- Search cards by name with sanitized, normalized API data
+- Advanced filters for card text, type, mana, colors, rarity, set, format,
+  stats, artist, language, printing traits, and price
+- Responsive card catalog with name, rarity, and set sorting
+- Accessible card-detail dialog
+- Alternate printings and image-size links
+- Marketplace purchase links for available printings
+- URL-backed searches, removable filter chips, and paginated results
+- Loading, empty, and error states
+- Graceful fallbacks for cards without artwork
+- Reduced-motion support
 
-## Tech Stack
+## Development
 
-**Client:** React, HTML, CSS, JavaScript
+```bash
+npm install
+npm start
+```
 
-## Tools Used
+The app runs at `http://localhost:3000`.
 
- - Magic The Gathering API: Utilized to retrieve comprehensive information about Magic cards. The Magic The Gathering API offers access to an extensive database of cards, including attributes such as names, types, mana costs, abilities, and more. By integrating the Magic The Gathering API, the card search engine app provides users with a seamless way to search for specific cards, view their attributes, and gather valuable information for deck building, strategy planning, or card analysis.
- - Material UI: Used to design and style various components such as buttons, cards, navigation bars, and form inputs giving a neat and polished look. 
+## Validation
+
+```bash
+npm test -- --watchAll=false
+npm run build
+```

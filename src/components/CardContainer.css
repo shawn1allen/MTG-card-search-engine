@@ -1,5 +1,131 @@
-.card-image {
-    max-width: 220px;
-    height: auto;
-    margin: 4px;
+.card-result {
+  min-width: 0;
+}
+
+.card-result-button {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  background: #111923;
+  color: #f5f1e8;
+  border: 1px solid #283441;
+  border-radius: 1rem;
+  text-align: left;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.card-result-button:hover {
+  border-color: #7d9a8f;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.26);
+  transform: translateY(-3px);
+}
+
+.card-art {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  aspect-ratio: 5 / 7;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(240, 191, 102, 0.16), transparent 45%),
+    #0a1018;
+  border-bottom: 1px solid #283441;
+}
+
+.card-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease;
+}
+
+.card-result-button:hover .card-art img {
+  transform: scale(1.025);
+}
+
+.card-art.image-error img {
+  display: none;
+}
+
+.card-art-fallback {
+  max-width: 70%;
+  color: #8e9aa6;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.card-view-icon {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  background: rgba(10, 16, 24, 0.88);
+  color: #f0bf66;
+  border: 1px solid rgba(240, 191, 102, 0.35);
+  border-radius: 50%;
+  opacity: 0;
+  transform: translateY(0.35rem);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.card-result-button:hover .card-view-icon,
+.card-result-button:focus-visible .card-view-icon {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card-result-copy {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1rem;
+}
+
+.card-result-heading {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.card-result-heading h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.card-result-heading > span {
+  flex: 0 0 auto;
+  color: #f0bf66;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.card-result-copy > p {
+  overflow: hidden;
+  margin: 0;
+  color: #99a6b2;
+  font-size: 0.78rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-result-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: #687684;
+  font-size: 0.66rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
