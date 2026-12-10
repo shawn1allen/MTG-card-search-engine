@@ -1,14 +1,12 @@
-import CardContainer from "../components/CardContainer"
-import "./CardList.css"
+import CardContainer from '../components/CardContainer';
+import './CardList.css';
 
-const CardList = ({ cardData }) => {
-
-
-    return (
-        <div className="card-list">
-            {cardData.map((card) => <CardContainer key={card.id} card={card} />)}
-        </div>
-    )
-}
+const CardList = ({ cards, onSelect }) => (
+  <div className="card-grid" aria-live="polite">
+    {cards.map((card) => (
+      <CardContainer key={card.id} card={card} onSelect={onSelect} />
+    ))}
+  </div>
+);
 
 export default CardList;

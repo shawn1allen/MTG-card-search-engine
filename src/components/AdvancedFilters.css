@@ -1,0 +1,224 @@
+.advanced-filters {
+  margin-top: 1.25rem;
+  background: #111923;
+  border: 1px solid #283441;
+  border-radius: 1rem;
+}
+
+.advanced-filters > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.advanced-filters > summary::-webkit-details-marker {
+  display: none;
+}
+
+.advanced-filters > summary > span:first-child {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.advanced-filters summary strong {
+  color: #f5f1e8;
+  font-size: 0.78rem;
+}
+
+.advanced-filters summary small {
+  color: #687684;
+  font-size: 0.66rem;
+}
+
+.filter-count {
+  padding: 0.35rem 0.55rem;
+  background: #0a1018;
+  color: #f0bf66;
+  border: 1px solid #34414d;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 800;
+}
+
+.filter-panel {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  border-top: 1px solid #283441;
+}
+
+.filter-section {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.filter-section legend {
+  width: 100%;
+  padding: 0 0 0.75rem;
+  color: #f0bf66;
+  border-bottom: 1px solid #283441;
+  font-size: 0.68rem;
+  font-weight: 850;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.filter-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.filter-grid label,
+.filter-section > label,
+.inline-select {
+  display: grid;
+  gap: 0.4rem;
+  color: #99a6b2;
+  font-size: 0.68rem;
+  font-weight: 750;
+}
+
+.filter-grid input,
+.filter-grid select,
+.filter-section > label input,
+.filter-section > label select,
+.inline-select select {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem 0.7rem;
+  background: #0a1018;
+  color: #f5f1e8;
+  border: 1px solid #34414d;
+  border-radius: 0.55rem;
+  outline: 0;
+}
+
+.filter-grid input:focus,
+.filter-grid select:focus,
+.filter-section > label input:focus,
+.filter-section > label select:focus,
+.inline-select select:focus {
+  border-color: #f0bf66;
+}
+
+.split-field {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 0.8fr) minmax(4rem, 0.45fr);
+  gap: 0.45rem;
+}
+
+.color-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.filter-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #99a6b2;
+  font-size: 0.68rem;
+  font-weight: 750;
+}
+
+.color-options,
+.trait-options {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.color-options label,
+.trait-options label {
+  display: inline-flex;
+  gap: 0.35rem;
+  align-items: center;
+  padding: 0.45rem 0.55rem;
+  background: #0a1018;
+  color: #99a6b2;
+  border: 1px solid #34414d;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  cursor: pointer;
+}
+
+.color-options input,
+.trait-options input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.color-options label:has(input:checked),
+.trait-options label:has(input:checked) {
+  color: #f5f1e8;
+  border-color: #f0bf66;
+}
+
+.mana-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  background: #8e9aa6;
+  border-radius: 50%;
+}
+
+.mana-w { background: #f5f1e8; }
+.mana-u { background: #66a7ff; }
+.mana-b { background: #756c86; }
+.mana-r { background: #ed6a5e; }
+.mana-g { background: #65b875; }
+.mana-c { background: #a7a7a7; }
+
+.inline-select {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  margin-top: 0.65rem;
+}
+
+.trait-options {
+  margin-top: 0.25rem;
+}
+
+.filter-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid #283441;
+}
+
+.filter-actions button {
+  padding: 0.55rem 0.75rem;
+  background: transparent;
+  color: #f0bf66;
+  border: 1px solid #f0bf66;
+  border-radius: 0.55rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.filter-actions span {
+  color: #687684;
+  font-size: 0.68rem;
+}
+
+@media (max-width: 760px) {
+  .filter-grid,
+  .filter-grid-three,
+  .color-filter-grid {
+    grid-template-columns: 1fr;
+  }
+}
