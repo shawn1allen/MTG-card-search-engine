@@ -1,14 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.71e1d8b1.css",
-    "main.js": "/static/js/main.ed0b3d03.js",
-    "static/media/mtg-logo.png": "/static/media/mtg-logo.10ec85c8676ce9ffac1a.png",
+    "main.css": "/static/css/main.7725d2b8.css",
+    "main.js": "/static/js/main.b0f4c1df.js",
     "index.html": "/index.html",
-    "main.71e1d8b1.css.map": "/static/css/main.71e1d8b1.css.map",
-    "main.ed0b3d03.js.map": "/static/js/main.ed0b3d03.js.map"
+    "main.7725d2b8.css.map": "/static/css/main.7725d2b8.css.map",
+    "main.b0f4c1df.js.map": "/static/js/main.b0f4c1df.js.map"
   },
   "entrypoints": [
-    "static/css/main.71e1d8b1.css",
-    "static/js/main.ed0b3d03.js"
+    "static/css/main.7725d2b8.css",
+    "static/js/main.b0f4c1df.js"
   ]
 }
